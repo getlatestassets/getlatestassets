@@ -1,0 +1,10 @@
+{
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "description": "Base image updates only. Renovate runs daily from the infrastructure repo's Woodpecker pipeline (on GitHub: the Renovate GitHub App) and opens one pull request per update.",
+    "extends": ["config:recommended"],
+    "enabledManagers": ["dockerfile"],
+    "dependencyDashboard": true,
+    "automerge": false,
+    "minimumReleaseAge": "3 days",
+    "internalChecksFilter": "strict"
+}
